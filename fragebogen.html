@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KNOWLEDGE HUNTER – Fragebogen</title>
+  <style>
+    :root { --bg: #1a1815; --karte: #24211d; --text: #e8e0c8; --leise: #a59c88; --akzent: #e9dcbf; --rand: rgba(203,191,159,0.3); }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 Georgia, serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 60px; }
+    h1 { letter-spacing: 0.18em; font-weight: normal; font-size: 26px; }
+    h2 { font-size: 15px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--leise); margin-top: 28px; }
+    .einleitung { color: var(--leise); }
+    label { display: block; margin: 16px 0 4px; }
+    input[type=text], textarea { width: 100%; box-sizing: border-box; background: var(--karte); color: var(--text); border: 1px solid var(--rand); border-radius: 6px; padding: 8px 10px; font: inherit; }
+    textarea { min-height: 70px; resize: vertical; }
+    .haken label { display: flex; gap: 10px; align-items: center; margin: 6px 0; }
+    pre { background: var(--karte); border: 1px solid var(--rand); border-radius: 6px; padding: 10px; white-space: pre-wrap; font-size: 13px; color: var(--leise); }
+    .knoepfe { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    button, a.knopf { background: var(--akzent); color: #1a1815; border: 0; border-radius: 6px; padding: 10px 16px; font: inherit; cursor: pointer; text-decoration: none; }
+    button.zweit, a.knopf.zweit { background: transparent; color: var(--text); border: 1px solid var(--rand); }
+    #meldung { color: #9fd18b; min-height: 1.5em; margin-top: 10px; }
+    small { color: var(--leise); }
+  </style>
+  <script type="module" crossorigin src="./assets/fragebogen-DXbu6_Zg.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+</head>
+<body>
+  <main id="seite"></main>
+</body>
+</html>
