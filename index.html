@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>KNOWLEDGE HUNTER</title>
+  <script type="module" crossorigin src="./assets/index-Cl4qGXP7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CkNE573-.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div id="crosshair"></div>
+    <div id="message"></div>
+    <div id="fps"></div>
+    <div id="clock"></div>
+    <div id="warn" hidden></div>
+    <div id="click-hint" hidden></div>
+    <div id="ausdauer" hidden><span></span><div class="track"><i></i></div></div>
+    <div id="bett-prompt" hidden></div>
+    <div id="akku"><span id="akku-name"></span><div class="track"><div id="akku-fill"></div></div><span id="akku-val"></span></div>
+    <div id="frag-count" hidden></div>
+    <div id="share-prompt" hidden></div>
+    <div id="talk-prompt" hidden></div>
+    <div id="kiste-prompt" hidden></div>
+    <div id="lotte-warn" hidden><i></i><span></span></div>
+    <div id="rad" hidden></div>
+    <div id="pfeilrad" class="radbox" hidden></div>
+    <div id="aim" hidden><i></i><i></i><i></i><i></i></div>
+    <div id="koecher" hidden></div>
+    <div id="bogen-prompt" hidden></div>
+    <div id="trust" hidden></div>
+    <div id="help" hidden></div>
+    <div id="tap" hidden>
+      <div id="tap-ring" hidden><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" class="bg"/><circle id="tap-ring-fill" cx="32" cy="32" r="26"/></svg><span id="tap-pct"></span></div>
+      <div id="tap-name"></div>
+      <div id="tap-preview"></div>
+      <div id="tap-prompt"></div>
+    </div>
+  </div>
+
+  <div id="fundus" class="overlay" hidden>
+    <div class="panel fundus-panel">
+      <div id="fundus-head"></div>
+      <div class="fundus-body"><div id="fundus-list"></div><div id="fundus-net"></div></div>
+      <p id="fundus-status"></p>
+      <p id="fundus-foot" class="hint"></p>
+    </div>
+  </div>
+
+  <div id="inventar" hidden></div>
+
+  <div id="ansicht-z" class="overlay light" hidden><div class="panel"><h2 class="titel"></h2><div class="inhalt"></div><p class="hint"></p></div></div>
+  <div id="ansicht-j" class="overlay light" hidden><div class="panel"><h2 class="titel"></h2><div class="inhalt"></div><p class="hint"></p></div></div>
+  <div id="ansicht-m" hidden><canvas id="karte-nebel"></canvas><div id="karte-marken"></div><div class="karte-titel"></div><p class="hint karte-hint"></p></div>
+  <div id="rast" hidden></div>
+  <div id="frag" class="overlay light" hidden>
+    <div class="frag-telefon">
+      <div id="frag-titel" class="frag-kopf"></div>
+      <div id="frag-log"></div>
+      <div id="frag-beispiele" class="frag-chips"></div>
+      <form id="frag-form"><input id="frag-feld" type="text" autocomplete="off" /><button id="frag-senden" type="submit"></button></form>
+      <p id="frag-hinweis" class="hint"></p>
+    </div>
+  </div>
+  <div id="fade"></div>
+
+  <div id="dialog" hidden>
+    <div class="dlg-name"></div>
+    <div class="dlg-text"></div>
+    <div class="dlg-answers"></div>
+    <p class="hint" id="dlg-hint"></p>
+  </div>
+
+  <div id="card" hidden>
+    <div class="card-inner">
+      <div id="card-kicker"></div>
+      <h3 id="card-title"></h3>
+      <div id="card-meta"></div>
+      <img id="card-bild" alt="" hidden>
+      <p id="card-text"></p>
+      <small id="card-hint"></small>
+    </div>
+  </div>
+
+  <div id="start" class="overlay">
+    <div class="panel">
+      <h1 id="title"></h1>
+      <p id="subtitle" class="sub"></p>
+      <p id="mood" class="mood"></p>
+      <p id="start-tipp" class="start-tipp"></p>
+      <div class="start-buttons"><button id="btn-new"></button><button id="btn-continue" class="secondary"></button></div>
+      <p id="save-info" class="save-info"></p>
+      <div id="controls" class="controls"></div>
+    </div>
+  </div>
+
+  <div id="pause" class="overlay" hidden>
+    <div class="panel pause-panel">
+      <h2 id="pause-title"></h2>
+      <div class="start-buttons"><button id="btn-resume"></button><button id="btn-save" class="secondary"></button><button id="btn-menu" class="secondary"></button><button id="btn-protokoll" class="secondary"></button></div>
+      <p id="pause-hint" class="save-info"></p>
+      <div id="pause-overview"></div>
+      <div id="pause-settings"></div>
+    </div>
+  </div>
+
+</body>
+</html>
