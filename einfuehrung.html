@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KNOWLEDGE HUNTER – Einführung</title>
+  <style>
+    :root { --bg: #1a1815; --karte: #24211d; --text: #e8e0c8; --leise: #a59c88; --akzent: #e9dcbf; --rand: rgba(203,191,159,0.3); }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Georgia, serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 60px; }
+    h1 { letter-spacing: 0.12em; font-weight: normal; font-size: 26px; }
+    h2 { font-size: 15px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--leise); margin: 34px 0 8px; }
+    h3 { margin: 18px 0 2px; font-size: 18px; }
+    p { margin: 6px 0; } li { margin: 6px 0; } ul { padding-left: 20px; }
+    .leise { color: var(--leise); }
+    dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 8px 0; }
+    dt { font-weight: bold; } dd { margin: 0; }
+    details { background: var(--karte); border: 1px solid var(--rand); border-radius: 6px; padding: 8px 12px; margin: 8px 0; }
+    summary { cursor: pointer; }
+    .knoepfe { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+    button, a.knopf { background: var(--akzent); color: #1a1815; border: 1px solid var(--akzent); border-radius: 6px; padding: 9px 15px; font: inherit; cursor: pointer; text-decoration: none; }
+    .zweit { background: transparent !important; color: var(--text) !important; border-color: var(--rand) !important; }
+    @media (max-width: 520px) { dl { grid-template-columns: 1fr; gap: 0; } dd { margin-bottom: 8px; } }
+    @media print {
+      :root { --bg: #fff; --karte: #fff; --text: #111; --leise: #444; --rand: #999; }
+      body { font-size: 11pt; } .knoepfe { display: none; } h2, h3 { break-after: avoid; } dl, details { break-inside: avoid; }
+    }
+  </style>
+  <script type="module" crossorigin src="./assets/einfuehrung-BGhLJ85W.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/texte-BS7UD-0-.js">
+</head>
+<body>
+  <main id="seite"></main>
+</body>
+</html>
